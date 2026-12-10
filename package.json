@@ -61,8 +61,8 @@
     "globals": "^17.15.0",
     "husky": "^9.1.7",
     "mocha": "^12.0.3",
-    "shinkansen-rails": "1.1.206",
-    "shinkansen-signals": "1.2.201",
+    "shinkansen-rails": "1.1.207",
+    "shinkansen-signals": "1.2.202",
     "sinon": "^22.1.0"
   },
   "imports": {
